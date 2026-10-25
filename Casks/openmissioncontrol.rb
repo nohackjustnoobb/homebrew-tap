@@ -12,15 +12,15 @@ cask "openmissioncontrol" do
   app "Open Mission Control.app"
 
   # Silently remove the quarantine tag post-installation
-  postflight do
-    system_command "xattr",
-                   args:         [
-                     "-r", "-d", "com.apple.quarantine",
-                     "#{appdir}/Open Mission Control.app"
-                   ],
-                   # Prevents installation from failing if the user already stripped it
-                   must_succeed: false,
-                   sudo:         false
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:         [
+          "-r", "-d", "com.apple.quarantine",
+          "{{appdir}}/Open Mission Control.app"
+        ],
+        # Prevents installation from failing if the user already stripped it
+        must_succeed: false,
+        sudo:         false
   end
 
   zap trash: [
