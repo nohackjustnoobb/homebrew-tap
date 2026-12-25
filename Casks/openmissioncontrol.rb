@@ -1,6 +1,6 @@
 cask "openmissioncontrol" do
-  version "1.2.1"
-  sha256 "bace5052b45d3ff80fd848c6433ee72cb5e50267c7e5076a595c1d6bf70c0945"
+  version "1.2.2"
+  sha256 "b716cbd81f8e7bd5a860d81a3d069339e8ff18e412843a19c09c8b0d3ed70107"
 
   url "https://github.com/nohackjustnoobb/OpenMissionControl/releases/download/v#{version}/OpenMissionControl.dmg"
   name "Open Mission Control"
